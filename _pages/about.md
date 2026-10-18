@@ -20,8 +20,8 @@ talks: true
 social: true # includes social icons at the bottom of the page
 ---
 
-Hello! I am a Ph.D. student at [KAIST Graduate School of AI](https://gsai.kaist.ac.kr/). I am fortunate to be co-advised by [Hyunwoo Kim](https://hyunw.kim/) and [Minjoon Seo](https://seominjoon.github.io). This summer, I am exploring test-time training at AWS AI Lab in New York.
+Hello! I am a Ph.D. student at [KAIST Graduate School of AI](https://gsai.kaist.ac.kr/), fortunate to be co-advised by [Hyunwoo Kim](https://hyunw.kim/) and [Minjoon Seo](https://seominjoon.github.io). I am currently a Research Intern at NVIDIA. Previously, I was an Applied Scientist Intern at AWS AI Lab in New York and a Research Intern at LG AI Research.
 
-I am interested in developing models that can continually improve and reason, drawing inspiration from human cognition. My research investigates the knowledge acquisition dynamics of language models and explores architectural mechanisms for lifelong learning and hierarchical planning. Current research topics include neural memory, test-time training, and memory systems for large language models.
+I am interested in developing models that can continually learn, adapt, and improve through experience. My research investigates memory as a fundamental mechanism underlying these capabilities, focusing on how models construct, update, and utilize memory over time. I am particularly interested in exploring diverse memory architectures and learning mechanisms, including test-time training and external memory systems.
 
 I hold a Master of Science in Artificial Intelligence from [KAIST Graduate School of AI](https://gsai.kaist.ac.kr/) and a Bachelor’s degree in Business Administration and Economics from [Korea University](https://www.korea.edu/sites/en/index.do). I previously worked as an economist at Bank of Korea.

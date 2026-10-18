@@ -1,7 +1,7 @@
 ---
 layout: post
 start_date: 2026-06-15
-end_date: 
+end_date: 2026-09-18
 inline: true
 related_posts: false
 ---
