@@ -1,5 +1,17 @@
 ---
 ---
+@misc{kim2026testtimetrainingpretrainedllms,
+      title={Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization}, 
+      author={Jiyeon Kim and Shuaichen Chang and Dongkyu Lee and Aditya Chattopadhyay and Peng Shi and Hideo Kobayashi and Yi Xiang and Luca Zancato and Jiarong Jiang},
+      year={2026},
+      eprint={2612.20740},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.20740}, 
+      abstract={Test-time training (TTT) enables a model to learn from its input context during inference by updating a subset of its parameters, effectively turning them into a form of dynamic memory. In-Place TTT extends this approach to pretrained LLMs by repurposing existing MLP parameters as fast weights through continued pretraining. Unlike dedicated memory trained from scratch, these parameters already encode useful computation, creating a tension between contextual adaptation and pretrained capabilities. We study this tension through a detailed analysis across multiple fast-weight learning rules, varying the update objective as well as write and forget gating mechanisms. Our central finding is that In-Place TTT can alter model performance without inducing a corresponding reliance on inference-time fast-weight updates. To understand how this behavior emerges, we examine training dynamics and find that In-Place TTT progressively limits how strongly fast-weight updates alter the model's computation, through mechanisms that depend on the learning rule. Amplifying updates at inference time can leave long-context retrieval intact while degrading pretrained capabilities, suggesting that capability preservation may partly explain this suppression. We further analyze how In-Place TTT shapes context utilization: the underlying model learns to attend more strongly to relevant evidence even without fast-weight updates, whereas the write gates governing those updates become more selective and focused on query-relevant tokens despite their limited direct contribution. Together, our results highlight the challenges of turning pretrained parameters into dynamic memory without disrupting the computation they already encode.},
+      venue={ICLR 2027},
+      selected={true}
+}
 
 @misc{Kim2026EarlyDecisions,
   title={Early Decisions Matter: Proximity Bias and Initial Trajectory Shaping in Non-Autoregressive Diffusion Language Models},
