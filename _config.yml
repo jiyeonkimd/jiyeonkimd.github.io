@@ -253,6 +253,7 @@ exclude:
   - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
+  - Resume_Jiyeon_Kim.pdf
   - readme_preview/
   - vendor
 keep_files:
