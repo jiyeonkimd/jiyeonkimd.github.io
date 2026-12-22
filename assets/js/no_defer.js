@@ -1,7 +1,8 @@
 // add bootstrap classes to tables
 $(document).ready(function () {
   $("table").each(function () {
-    if (determineComputedTheme() == "dark") {
+    // data-theme is only set by initTheme(), i.e. when site.enable_darkmode is true
+    if (document.documentElement.getAttribute("data-theme") === "dark") {
       $(this).addClass("table-dark");
     } else {
       $(this).removeClass("table-dark");
